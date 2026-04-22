@@ -31,25 +31,35 @@ function initDataDir() {
                     {
                         pos: 'v.',
                         definitions: [
-                            '放弃，抛弃',
-                            '遗弃，离弃',
-                            '放纵，沉湎于',
-                            '放弃（信念、信仰）'
-                        ],
-                        examples: [
-                            'He abandoned his car in the snowstorm. 他在暴风雪中遗弃了他的汽车。',
-                            'She abandoned herself to grief after hearing the bad news. 听到坏消息后，她沉浸在悲痛之中。'
+                            {
+                                text: '放弃，抛弃',
+                                example: 'He abandoned his car in the snowstorm. 他在暴风雪中遗弃了他的汽车。'
+                            },
+                            {
+                                text: '遗弃，离弃',
+                                example: 'The sailors abandoned the sinking ship. 水手们放弃了正在下沉的船。'
+                            },
+                            {
+                                text: '放纵，沉湎于',
+                                example: 'She abandoned herself to grief after hearing the bad news. 听到坏消息后，她沉浸在悲痛之中。'
+                            },
+                            {
+                                text: '放弃（信念、信仰）',
+                                example: 'He abandoned his religious beliefs later in life. 他晚年放弃了自己的宗教信仰。'
+                            }
                         ]
                     },
                     {
                         pos: 'n.',
                         definitions: [
-                            '放任，狂热',
-                            '尽情，无拘无束'
-                        ],
-                        examples: [
-                            'He spent money with abandon on his vacation. 他在度假时尽情挥霍金钱。',
-                            'They danced with wild abandon at the party. 他们在派对上疯狂地跳舞。'
+                            {
+                                text: '放任，狂热',
+                                example: 'They danced with wild abandon at the party. 他们在派对上尽情地跳舞。'
+                            },
+                            {
+                                text: '尽情，无拘无束',
+                                example: 'The children played with complete abandon in the park. 孩子们在公园里无拘无束地玩耍。'
+                            }
                         ]
                     }
                 ],
@@ -77,31 +87,39 @@ function initDataDir() {
                     {
                         pos: 'n.',
                         definitions: [
-                            '能力，才能',
-                            '本领，才智',
-                            '技能，才干',
-                            '（法律上的）资格，权限'
-                        ],
-                        examples: [
-                            'She has the ability to solve complex problems quickly. 她有能力快速解决复杂问题。',
-                            'The job requires special abilities in computer programming. 这份工作需要计算机编程方面的特殊技能。'
+                            {
+                                text: '能力，才能',
+                                example: 'She has the ability to solve complex problems. 她有解决复杂问题的能力。'
+                            },
+                            {
+                                text: '本领，才智',
+                                example: 'His ability in mathematics is outstanding. 他在数学方面的能力非常出色。'
+                            },
+                            {
+                                text: '技能，才干',
+                                example: 'The job requires exceptional leadership abilities. 这份工作需要出色的领导才能。'
+                            },
+                            {
+                                text: '（法律上的）资格，权限',
+                                example: 'She has the legal ability to enter into contracts. 她具有签订合同的法律资格。'
+                            }
                         ]
                     }
                 ],
                 synonyms: [
-                    { word: 'capability', meaning: '能力，才能' },
                     { word: 'capacity', meaning: '能力，容量' },
-                    { word: 'skill', meaning: '技能，技巧' }
+                    { word: 'capability', meaning: '能力，才能' },
+                    { word: 'talent', meaning: '天赋，才能' }
                 ],
                 nearSynonyms: [
-                    { word: 'talent', meaning: '天赋，才能' },
-                    { word: 'gift', meaning: '天赋，礼物' },
-                    { word: 'competence', meaning: '能力，胜任' }
+                    { word: 'skill', meaning: '技能' },
+                    { word: 'competence', meaning: '能力' },
+                    { word: 'aptitude', meaning: '天资' }
                 ],
                 phrases: [
+                    { phrase: 'ability to do sth', meaning: '做某事的能力' },
                     { phrase: 'to the best of one\'s ability', meaning: '尽某人最大努力' },
-                    { phrase: 'have the ability to do', meaning: '有能力做某事' },
-                    { phrase: 'reading ability', meaning: '阅读能力' }
+                    { phrase: 'reading/writing ability', meaning: '阅读/写作能力' }
                 ]
             },
             {
@@ -112,32 +130,43 @@ function initDataDir() {
                     {
                         pos: 'v.',
                         definitions: [
-                            '吸收（液体、气体等）',
-                            '理解，掌握（知识）',
-                            '吸引（注意），使全神贯注',
-                            '吞并，兼并',
-                            '承受（冲击、成本等）'
-                        ],
-                        examples: [
-                            'Plants absorb water from the soil through their roots. 植物通过根部从土壤中吸收水分。',
-                            'She was so absorbed in her book that she didn\'t hear the phone ring. 她全神贯注地看书，连电话铃响都没听见。'
+                            {
+                                text: '吸收（液体、气体等）',
+                                example: 'Plants absorb water from the soil. 植物从土壤中吸收水分。'
+                            },
+                            {
+                                text: '理解，掌握（知识）',
+                                example: 'It takes time to absorb new information. 吸收新信息需要时间。'
+                            },
+                            {
+                                text: '吸引（注意），使全神贯注',
+                                example: 'She was absorbed in her book and didn\'t hear me. 她全神贯注地看书，没听见我的话。'
+                            },
+                            {
+                                text: '吞并，兼并',
+                                example: 'The large company absorbed several smaller firms. 这家大公司吞并了几家小公司。'
+                            },
+                            {
+                                text: '承受（冲击、成本等）',
+                                example: 'The company absorbed the increased costs. 公司承担了增加的成本。'
+                            }
                         ]
                     }
                 ],
                 synonyms: [
-                    { word: 'soak up', meaning: '吸收' },
-                    { word: 'take in', meaning: '吸收，理解' },
+                    { word: 'soak', meaning: '浸泡，吸收' },
+                    { word: 'engross', meaning: '使全神贯注' },
                     { word: 'assimilate', meaning: '吸收，同化' }
                 ],
                 nearSynonyms: [
-                    { word: 'engross', meaning: '使全神贯注' },
-                    { word: 'immerse', meaning: '沉浸于' },
-                    { word: 'consume', meaning: '消耗，消费' }
+                    { word: 'take in', meaning: '吸收，理解' },
+                    { word: 'incorporate', meaning: '合并，吸收' },
+                    { word: 'digest', meaning: '消化，吸收' }
                 ],
                 phrases: [
                     { phrase: 'be absorbed in', meaning: '全神贯注于' },
-                    { phrase: 'absorb the cost', meaning: '承担费用' },
-                    { phrase: 'absorb knowledge', meaning: '吸收知识' }
+                    { phrase: 'absorb knowledge', meaning: '吸收知识' },
+                    { phrase: 'absorb the cost', meaning: '承担成本' }
                 ]
             },
             {
@@ -148,30 +177,38 @@ function initDataDir() {
                     {
                         pos: 'v.',
                         definitions: [
-                            '完成，实现',
-                            '达到，做到',
-                            '走完（路程）',
-                            '使完美，使有造诣'
-                        ],
-                        examples: [
-                            'We accomplished our goal of raising $10,000 for charity. 我们完成了为慈善筹集1万美元的目标。',
-                            'She accomplished the difficult task in just one week. 她仅用一周就完成了这项艰巨的任务。'
+                            {
+                                text: '完成，实现',
+                                example: 'We accomplished our goal ahead of schedule. 我们提前完成了目标。'
+                            },
+                            {
+                                text: '达到，做到',
+                                example: 'She accomplished the task with great efficiency. 她高效地完成了这项任务。'
+                            },
+                            {
+                                text: '走完（路程）',
+                                example: 'They accomplished the journey in three days. 他们在三天内完成了旅程。'
+                            },
+                            {
+                                text: '使完美，使有造诣',
+                                example: 'She is accomplished in both music and art. 她在音乐和艺术方面都有造诣。'
+                            }
                         ]
                     }
                 ],
                 synonyms: [
-                    { word: 'achieve', meaning: '实现，达到' },
-                    { word: 'complete', meaning: '完成' },
-                    { word: 'fulfill', meaning: '实现，履行' }
-                ],
-                nearSynonyms: [
-                    { word: 'attain', meaning: '达到，获得' },
-                    { word: 'realize', meaning: '实现，意识到' },
+                    { word: 'achieve', meaning: '达到，实现' },
+                    { word: 'fulfill', meaning: '完成，履行' },
                     { word: 'execute', meaning: '执行，完成' }
                 ],
+                nearSynonyms: [
+                    { word: 'complete', meaning: '完成' },
+                    { word: 'attain', meaning: '达到' },
+                    { word: 'realize', meaning: '实现' }
+                ],
                 phrases: [
-                    { phrase: 'accomplish a goal', meaning: '实现目标' },
                     { phrase: 'accomplish a task', meaning: '完成任务' },
+                    { phrase: 'accomplish a goal', meaning: '实现目标' },
                     { phrase: 'accomplish nothing', meaning: '一事无成' }
                 ]
             },
@@ -183,29 +220,34 @@ function initDataDir() {
                     {
                         pos: 'adj.',
                         definitions: [
-                            '准确的，精确的',
-                            '正确的，无误的',
-                            '精密的，精准的'
-                        ],
-                        examples: [
-                            'The weather forecast was accurate - it rained exactly as predicted. 天气预报很准确——正如预测的那样下雨了。',
-                            'She gave an accurate description of the suspect to the police. 她向警方准确描述了嫌疑犯的特征。'
+                            {
+                                text: '准确的，精确的',
+                                example: 'The clock is accurate to within a second. 这个时钟的误差在一秒以内。'
+                            },
+                            {
+                                text: '正确的，无误的',
+                                example: 'She gave an accurate description of the accident. 她对事故作了准确的描述。'
+                            },
+                            {
+                                text: '精密的，精准的',
+                                example: 'This instrument requires accurate measurements. 这个仪器需要精确的测量。'
+                            }
                         ]
                     }
                 ],
                 synonyms: [
-                    { word: 'precise', meaning: '精确的' },
-                    { word: 'exact', meaning: '准确的，确切的' },
+                    { word: 'precise', meaning: '精确的，准确的' },
+                    { word: 'exact', meaning: '确切的，精确的' },
                     { word: 'correct', meaning: '正确的' }
                 ],
                 nearSynonyms: [
-                    { word: 'perfect', meaning: '完美的' },
                     { word: 'true', meaning: '真实的' },
-                    { word: 'reliable', meaning: '可靠的' }
+                    { word: 'reliable', meaning: '可靠的' },
+                    { word: 'valid', meaning: '有效的' }
                 ],
                 phrases: [
+                    { phrase: 'accurate information', meaning: '准确的信息' },
                     { phrase: 'be accurate in', meaning: '在...方面准确' },
-                    { phrase: 'accurate information', meaning: '准确信息' },
                     { phrase: 'to be accurate', meaning: '准确地说' }
                 ]
             },
@@ -217,26 +259,34 @@ function initDataDir() {
                     {
                         pos: 'v.',
                         definitions: [
-                            '达到，实现',
-                            '完成，成功',
-                            '获得，赢得',
-                            '通过努力达到'
-                        ],
-                        examples: [
-                            'She achieved her dream of becoming a doctor after years of hard work. 经过多年努力，她实现了当医生的梦想。',
-                            'The team achieved victory in the final seconds of the game. 球队在比赛的最后几秒钟取得了胜利。'
+                            {
+                                text: '达到，实现',
+                                example: 'He achieved his dream of becoming a doctor. 他实现了当医生的梦想。'
+                            },
+                            {
+                                text: '完成，成功',
+                                example: 'The company achieved record profits this year. 公司今年创下了创纪录的利润。'
+                            },
+                            {
+                                text: '获得，赢得',
+                                example: 'She achieved first prize in the competition. 她在比赛中获得了一等奖。'
+                            },
+                            {
+                                text: '通过努力达到',
+                                example: 'He achieved success through hard work. 他通过努力工作获得了成功。'
+                            }
                         ]
                     }
                 ],
                 synonyms: [
-                    { word: 'accomplish', meaning: '完成，实现' },
                     { word: 'attain', meaning: '达到，获得' },
-                    { word: 'reach', meaning: '达到，到达' }
+                    { word: 'accomplish', meaning: '完成，实现' },
+                    { word: 'reach', meaning: '到达，达成' }
                 ],
                 nearSynonyms: [
-                    { word: 'gain', meaning: '获得' },
                     { word: 'obtain', meaning: '获得' },
-                    { word: 'secure', meaning: '获得，确保' }
+                    { word: 'secure', meaning: '获得，确保' },
+                    { word: 'win', meaning: '赢得' }
                 ],
                 phrases: [
                     { phrase: 'achieve success', meaning: '取得成功' },
@@ -252,30 +302,35 @@ function initDataDir() {
                     {
                         pos: 'adj.',
                         definitions: [
-                            '充足的，足够的',
-                            '适当的，胜任的',
-                            '勉强够的，差强人意的'
-                        ],
-                        examples: [
-                            'We have adequate supplies to last through the winter. 我们有足够的物资度过冬天。',
-                            'Her performance was adequate but not outstanding. 她的表现尚可，但不算出色。'
+                            {
+                                text: '充足的，足够的',
+                                example: 'We have adequate time to finish the project. 我们有足够的时间完成这个项目。'
+                            },
+                            {
+                                text: '适当的，胜任的',
+                                example: 'She is adequate to the task. 她能胜任这项任务。'
+                            },
+                            {
+                                text: '勉强够的，差强人意的',
+                                example: 'Her performance was adequate but not outstanding. 她的表现尚可，但并不出色。'
+                            }
                         ]
                     }
                 ],
                 synonyms: [
-                    { word: 'sufficient', meaning: '足够的' },
+                    { word: 'sufficient', meaning: '足够的，充分的' },
                     { word: 'enough', meaning: '足够的' },
-                    { word: 'ample', meaning: '充足的' }
+                    { word: 'competent', meaning: '胜任的' }
                 ],
                 nearSynonyms: [
                     { word: 'satisfactory', meaning: '令人满意的' },
                     { word: 'acceptable', meaning: '可接受的' },
-                    { word: 'competent', meaning: '有能力的' }
+                    { word: 'suitable', meaning: '合适的' }
                 ],
                 phrases: [
+                    { phrase: 'adequate resources', meaning: '充足的资源' },
                     { phrase: 'be adequate for', meaning: '对...足够' },
-                    { phrase: 'adequate preparation', meaning: '充分准备' },
-                    { phrase: 'barely adequate', meaning: '勉强够用' }
+                    { phrase: 'adequate to the task', meaning: '胜任这项任务' }
                 ]
             },
             {
@@ -286,27 +341,38 @@ function initDataDir() {
                     {
                         pos: 'v.',
                         definitions: [
-                            '调整，调节',
-                            '适应，习惯',
-                            '校正，校准',
-                            '整理，安排',
-                            '解决（纠纷）'
-                        ],
-                        examples: [
-                            'You need to adjust the camera focus to get a clear picture. 你需要调整相机焦距以获得清晰的照片。',
-                            'It took her a few months to adjust to living in a foreign country. 她花了几个月时间才适应在国外的生活。'
+                            {
+                                text: '调整，调节',
+                                example: 'You need to adjust the camera settings. 你需要调整相机的设置。'
+                            },
+                            {
+                                text: '适应，习惯',
+                                example: 'It took her a while to adjust to the new job. 她花了一段时间才适应新工作。'
+                            },
+                            {
+                                text: '校正，校准',
+                                example: 'Please adjust the microscope for better focus. 请调整显微镜以便更好地对焦。'
+                            },
+                            {
+                                text: '整理，安排',
+                                example: 'He adjusted his schedule to fit the meeting. 他调整了日程以适应会议。'
+                            },
+                            {
+                                text: '解决（纠纷）',
+                                example: 'They adjusted their differences peacefully. 他们和平地解决了分歧。'
+                            }
                         ]
                     }
                 ],
                 synonyms: [
                     { word: 'adapt', meaning: '适应，改编' },
-                    { word: 'modify', meaning: '修改，调整' },
-                    { word: 'regulate', meaning: '调节，控制' }
+                    { word: 'regulate', meaning: '调节，控制' },
+                    { word: 'tune', meaning: '调整，调音' }
                 ],
                 nearSynonyms: [
+                    { word: 'modify', meaning: '修改' },
                     { word: 'alter', meaning: '改变' },
-                    { word: 'change', meaning: '改变' },
-                    { word: 'tune', meaning: '调整，调音' }
+                    { word: 'accommodate', meaning: '适应' }
                 ],
                 phrases: [
                     { phrase: 'adjust to', meaning: '适应' },
@@ -322,58 +388,81 @@ function initDataDir() {
                     {
                         pos: 'v.',
                         definitions: [
-                            '前进，推进',
-                            '进步，进展',
-                            '提前，提早',
-                            '预付，垫付',
-                            '提出（建议等）'
-                        ],
-                        examples: [
-                            'The army advanced slowly toward the enemy\'s position. 军队缓慢地向敌军阵地推进。',
-                            'Technology has advanced rapidly in the past decade. 技术在过去十年中进步迅速。'
+                            {
+                                text: '前进，推进',
+                                example: 'The troops advanced toward the enemy. 部队向敌人前进。'
+                            },
+                            {
+                                text: '进步，进展',
+                                example: 'Our research has advanced significantly. 我们的研究取得了重大进展。'
+                            },
+                            {
+                                text: '提前，提早',
+                                example: 'The meeting was advanced by one hour. 会议提前了一小时。'
+                            },
+                            {
+                                text: '预付，垫付',
+                                example: 'The company advanced him $1000 for travel expenses. 公司预付给他1000美元差旅费。'
+                            },
+                            {
+                                text: '提出（建议等）',
+                                example: 'He advanced a new theory at the conference. 他在会议上提出了一个新理论。'
+                            }
                         ]
                     },
                     {
                         pos: 'n.',
                         definitions: [
-                            '前进，进展',
-                            '进步，改进',
-                            '预付款项',
-                            '（价格）上涨',
-                            '友好表示'
-                        ],
-                        examples: [
-                            'Scientists have made significant advances in cancer research. 科学家在癌症研究方面取得了重大进展。',
-                            'The company asked for an advance of $50,000 to cover initial costs. 公司要求预付5万美元以支付初始费用。'
+                            {
+                                text: '前进，进展',
+                                example: 'The advance of the army was slow. 军队的前进很缓慢。'
+                            },
+                            {
+                                text: '进步，改进',
+                                example: 'There have been great advances in technology. 技术方面取得了巨大进步。'
+                            },
+                            {
+                                text: '预付款项',
+                                example: 'He asked for an advance on his salary. 他要求预支薪水。'
+                            },
+                            {
+                                text: '（价格）上涨',
+                                example: 'The advance in stock prices surprised analysts. 股价上涨让分析师感到意外。'
+                            },
+                            {
+                                text: '友好表示',
+                                example: 'Her advances were politely rejected. 她的友好表示被礼貌地拒绝了。'
+                            }
                         ]
                     },
                     {
                         pos: 'adj.',
                         definitions: [
-                            '预先的，提前的',
-                            '先行的，先遣的'
-                        ],
-                        examples: [
-                            'Please give us advance notice if you need to cancel. 如果你需要取消，请提前通知我们。',
-                            'The advance team arrived at the venue three hours before the event. 先遣队在活动前三小时到达会场。'
+                            {
+                                text: '预先的，提前的',
+                                example: 'We need advance notice of your arrival. 我们需要提前收到你到达的通知。'
+                            },
+                            {
+                                text: '先行的，先遣的',
+                                example: 'The advance team arrived first. 先遣队最先到达。'
+                            }
                         ]
                     }
                 ],
                 synonyms: [
-                    { word: 'progress', meaning: '进步，前进' },
-                    { word: 'proceed', meaning: '继续进行' },
-                    { word: 'forward', meaning: '前进' }
+                    { word: 'progress', meaning: '进步，进展' },
+                    { word: 'proceed', meaning: '前进，继续' },
+                    { word: 'forward', meaning: '向前推进' }
                 ],
                 nearSynonyms: [
                     { word: 'develop', meaning: '发展' },
                     { word: 'improve', meaning: '改进' },
-                    { word: 'promote', meaning: '促进' }
+                    { word: 'move forward', meaning: '前进' }
                 ],
                 phrases: [
-                    { phrase: 'in advance', meaning: '提前' },
-                    { phrase: 'make advances', meaning: '取得进展' },
+                    { phrase: 'in advance', meaning: '提前，预先' },
                     { phrase: 'advance payment', meaning: '预付款' },
-                    { phrase: 'advance notice', meaning: '提前通知' }
+                    { phrase: 'advance warning', meaning: '预先警告' }
                 ]
             },
             {
@@ -384,44 +473,56 @@ function initDataDir() {
                     {
                         pos: 'n.',
                         definitions: [
-                            '优势，有利条件',
-                            '好处，利益',
-                            '优点，长处',
-                            '（网球中的）局末平分后领先的一分'
-                        ],
-                        examples: [
-                            'His height gives him a clear advantage over other basketball players. 他的身高使他比其他篮球运动员有明显优势。',
-                            'One advantage of living in the city is having easy access to public transportation. 住在城市的一个好处是交通便利。'
+                            {
+                                text: '优势，有利条件',
+                                example: 'His experience gave him an advantage over others. 他的经验使他比别人有优势。'
+                            },
+                            {
+                                text: '好处，利益',
+                                example: 'There are many advantages to living in the city. 住在城市有很多好处。'
+                            },
+                            {
+                                text: '优点，长处',
+                                example: 'The main advantage of this plan is its simplicity. 这个计划的主要优点是简单。'
+                            },
+                            {
+                                text: '（网球中的）局末平分后领先的一分',
+                                example: 'She won the advantage and then the game. 她赢得了优势分，然后赢得了这一局。'
+                            }
                         ]
                     },
                     {
                         pos: 'v.',
                         definitions: [
-                            '有利于，有助于',
-                            '使处于有利地位',
-                            '利用'
-                        ],
-                        examples: [
-                            'The new tax policy advantages small businesses. 新的税收政策有利于小企业。',
-                            'She tried to advantage herself by taking credit for the team\'s work. 她试图把团队工作的功劳归于自己以谋取利益。'
+                            {
+                                text: '有利于，有助于',
+                                example: 'The new policy advantages small businesses. 新政策对小企业有利。'
+                            },
+                            {
+                                text: '使处于有利地位',
+                                example: 'His background advantages him in the job market. 他的背景使他在就业市场上处于有利地位。'
+                            },
+                            {
+                                text: '利用',
+                                example: 'We should advantage ourselves of this opportunity. 我们应该利用这个机会。'
+                            }
                         ]
                     }
                 ],
                 synonyms: [
-                    { word: 'benefit', meaning: '好处，利益' },
-                    { word: 'edge', meaning: '优势' },
-                    { word: 'merit', meaning: '优点，价值' }
+                    { word: 'benefit', meaning: '利益，好处' },
+                    { word: 'edge', meaning: '优势，边缘' },
+                    { word: 'upper hand', meaning: '优势' }
                 ],
                 nearSynonyms: [
-                    { word: 'strength', meaning: '优势，力量' },
-                    { word: 'plus', meaning: '优点，好处' },
-                    { word: 'virtue', meaning: '优点，美德' }
+                    { word: 'merit', meaning: '优点' },
+                    { word: 'strength', meaning: '长处' },
+                    { word: 'profit', meaning: '利益' }
                 ],
                 phrases: [
                     { phrase: 'take advantage of', meaning: '利用' },
                     { phrase: 'have an advantage over', meaning: '比...有优势' },
-                    { phrase: 'to one\'s advantage', meaning: '对某人有利' },
-                    { phrase: 'give someone an advantage', meaning: '给某人优势' }
+                    { phrase: 'to one\'s advantage', meaning: '对某人有利' }
                 ]
             }
         ];

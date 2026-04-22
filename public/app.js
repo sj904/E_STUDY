@@ -212,12 +212,15 @@ class EnglishStudyTool {
                 <div class="meaning-item ${index > 0 ? 'with-border' : ''}">
                     <span class="pos-tag ${posClass}">${meaning.pos} ${posLabel}</span>
                     <div class="definition-list">
-                        ${meaning.definitions.map((def, i) => `
-                            <p class="definition">
-                                <span class="definition-number">${i + 1}.</span>
-                                ${def}
-                            </p>
-                        `).join('')}
+                        ${meaning.definitions.map((def, i) => {
+                            const defText = typeof def === 'object' ? def.text : def;
+                            return `
+                                <p class="definition">
+                                    <span class="definition-number">${i + 1}.</span>
+                                    ${defText}
+                                </p>
+                            `;
+                        }).join('')}
                     </div>
                 </div>
             `;
@@ -234,7 +237,10 @@ class EnglishStudyTool {
             return;
         }
 
-        const hasExamples = this.currentWord.meanings && this.currentWord.meanings.some(m => m.examples && m.examples.length > 0);
+        const hasExamples = this.currentWord.meanings && this.currentWord.meanings.some(m => 
+            (m.examples && m.examples.length > 0) || 
+            (m.definitions && m.definitions.some(d => typeof d === 'object' && d.example))
+        );
         const hasSynonyms = this.currentWord.synonyms && this.currentWord.synonyms.length > 0;
         const hasNearSynonyms = this.currentWord.nearSynonyms && this.currentWord.nearSynonyms.length > 0;
         const hasPhrases = this.currentWord.phrases && this.currentWord.phrases.length > 0;
@@ -279,7 +285,15 @@ class EnglishStudyTool {
         let hasExamples = false;
 
         this.currentWord.meanings.forEach((meaning, meaningIndex) => {
-            if (!meaning.examples || meaning.examples.length === 0) {
+            if (!meaning.definitions || meaning.definitions.length === 0) {
+                return;
+            }
+
+            const meaningHasExamples = meaning.definitions.some(def => 
+                typeof def === 'object' && def.example
+            );
+            
+            if (!meaningHasExamples) {
                 return;
             }
 
@@ -295,25 +309,25 @@ class EnglishStudyTool {
                 <div class="example-group">
                     <div class="example-group-header">
                         <span class="example-pos-tag ${posClass}">${meaning.pos} ${posLabel}</span>
-                        <div class="example-definitions">
-                            ${meaning.definitions.map((def, i) => `
-                                <span class="example-definition">
-                                    <span class="example-def-number">${i + 1}.</span>
-                                    ${def}
-                                </span>
-                            `).join('')}
-                        </div>
                     </div>
                     <div class="example-items">
             `;
 
-            meaning.examples.forEach((example, exIndex) => {
+            meaning.definitions.forEach((def, defIndex) => {
+                const defText = typeof def === 'object' ? def.text : def;
+                const example = typeof def === 'object' ? def.example : null;
+                
                 html += `
                     <div class="example-item">
-                        <p class="example-text">
-                            <span class="example-number">${exIndex + 1}.</span>
-                            ${example}
+                        <p class="example-definition-text">
+                            <span class="example-def-number">${defIndex + 1}.</span>
+                            ${defText}
                         </p>
+                        ${example ? `
+                            <p class="example-text">
+                                ${example}
+                            </p>
+                        ` : ''}
                     </div>
                 `;
             });

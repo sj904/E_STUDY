@@ -622,6 +622,14 @@ footer {
     margin-right: 6px;
 }
 
+.example-definition-text {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #555;
+    margin: 0 0 8px 0;
+    text-align: left;
+}
+
 .example-text {
     font-size: 1rem;
     line-height: 1.7;
