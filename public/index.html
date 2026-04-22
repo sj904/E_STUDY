@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>英语学习工具</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>英语学习工具</h1>
+            <p class="subtitle">一次学习一个单词，日积月累，成就非凡</p>
+        </header>
+
+        <nav class="mode-selector">
+            <button id="normalMode" class="mode-btn active" data-mode="normal">
+                <span class="icon">📚</span> 普通学习
+            </button>
+            <button id="easyWrongMode" class="mode-btn" data-mode="easy-wrong">
+                <span class="icon">❌</span> 易错词库
+                <span class="badge" id="easyWrongCount">0</span>
+            </button>
+            <button id="hardMode" class="mode-btn" data-mode="hard">
+                <span class="icon">💪</span> 难记忆词库
+                <span class="badge" id="hardCount">0</span>
+            </button>
+        </nav>
+
+        <main class="study-area">
+            <div class="word-card" id="wordCard">
+                <div class="word-display">
+                    <h2 id="currentWord">加载中...</h2>
+                    <p class="pronunciation" id="pronunciation"></p>
+                </div>
+                
+                <div class="meaning-area" id="meaningArea">
+                    <div class="meanings-list" id="meaningsList"></div>
+                </div>
+
+                <div class="details-section" id="detailsSection" style="display: none;">
+                    <div class="tabs">
+                        <button class="tab-btn active" data-tab="examples">
+                            <span class="tab-icon">📝</span> 例句
+                        </button>
+                        <button class="tab-btn" data-tab="synonyms">
+                            <span class="tab-icon">🔄</span> 同义词
+                        </button>
+                        <button class="tab-btn" data-tab="nearSynonyms">
+                            <span class="tab-icon">🔀</span> 近义词
+                        </button>
+                        <button class="tab-btn" data-tab="phrases">
+                            <span class="tab-icon">📐</span> 短语
+                        </button>
+                    </div>
+                    
+                    <div class="tab-content">
+                        <div class="tab-pane active" id="examplesTab">
+                            <div class="examples-list" id="examplesList"></div>
+                        </div>
+                        <div class="tab-pane" id="synonymsTab">
+                            <div class="words-list" id="synonymsList"></div>
+                        </div>
+                        <div class="tab-pane" id="nearSynonymsTab">
+                            <div class="words-list" id="nearSynonymsList"></div>
+                        </div>
+                        <div class="tab-pane" id="phrasesTab">
+                            <div class="phrases-list" id="phrasesList"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="action-buttons">
+                    <button id="nextWordBtn" class="btn secondary">
+                        <span class="icon">➡️</span> 下一个单词
+                    </button>
+                </div>
+
+                <div class="mark-buttons" id="markButtons">
+                    <p class="mark-hint">标记此单词：</p>
+                    <button id="markEasyWrongBtn" class="btn warning">
+                        <span class="icon">❌</span> 添加到易错词库
+                    </button>
+                    <button id="markHardBtn" class="btn danger">
+                        <span class="icon">💪</span> 添加到难记忆词库
+                    </button>
+                </div>
+
+                <div class="remove-button" id="removeButton" style="display: none;">
+                    <button id="removeFromListBtn" class="btn warning-outline">
+                        <span class="icon">📤</span> 从当前词库移除
+                    </button>
+                </div>
+            </div>
+
+            <div class="empty-state" id="emptyState" style="display: none;">
+                <div class="empty-icon">📭</div>
+                <h3>词库为空</h3>
+                <p>当前词库中没有单词，请先在普通学习模式下添加单词到易错或难记忆词库。</p>
+            </div>
+        </main>
+
+        <footer>
+            <div class="stats">
+                <span>总单词数: <strong id="totalWords">0</strong></span>
+                <span>易错词库: <strong id="easyWrongStats">0</strong></span>
+                <span>难记忆词库: <strong id="hardStats">0</strong></span>
+            </div>
+        </footer>
+    </div>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
