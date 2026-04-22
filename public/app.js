@@ -260,33 +260,74 @@ class EnglishStudyTool {
             return;
         }
 
-        let allExamples = [];
-        this.currentWord.meanings.forEach((meaning, index) => {
-            if (meaning.examples && meaning.examples.length > 0) {
-                meaning.examples.forEach(example => {
-                    allExamples.push({
-                        pos: meaning.pos,
-                        example: example
-                    });
-                });
-            }
-        });
-
-        if (allExamples.length === 0) {
-            examplesList.innerHTML = '<p class="no-data">暂无例句</p>';
-            return;
-        }
+        const posLabels = {
+            'v.': '动词',
+            'n.': '名词',
+            'adj.': '形容词',
+            'adv.': '副词',
+            'prep.': '介词',
+            'conj.': '连词',
+            'pron.': '代词',
+            'num.': '数词',
+            'art.': '冠词',
+            'int.': '感叹词',
+            'aux.': '助动词',
+            'modal v.': '情态动词'
+        };
 
         let html = '';
-        allExamples.forEach((item, index) => {
-            const posClass = this.getPosClass(item.pos);
+        let hasExamples = false;
+
+        this.currentWord.meanings.forEach((meaning, meaningIndex) => {
+            if (!meaning.examples || meaning.examples.length === 0) {
+                return;
+            }
+
+            hasExamples = true;
+            const posLabel = posLabels[meaning.pos] || meaning.pos;
+            const posClass = this.getPosClass(meaning.pos);
+
+            if (meaningIndex > 0) {
+                html += '<div class="example-group-divider"></div>';
+            }
+
             html += `
-                <div class="example-item">
-                    <span class="example-pos-tag ${posClass}">${item.pos}</span>
-                    <p class="example-text">${item.example}</p>
+                <div class="example-group">
+                    <div class="example-group-header">
+                        <span class="example-pos-tag ${posClass}">${meaning.pos} ${posLabel}</span>
+                        <div class="example-definitions">
+                            ${meaning.definitions.map((def, i) => `
+                                <span class="example-definition">
+                                    <span class="example-def-number">${i + 1}.</span>
+                                    ${def}
+                                </span>
+                            `).join('')}
+                        </div>
+                    </div>
+                    <div class="example-items">
+            `;
+
+            meaning.examples.forEach((example, exIndex) => {
+                html += `
+                    <div class="example-item">
+                        <p class="example-text">
+                            <span class="example-number">${exIndex + 1}.</span>
+                            ${example}
+                        </p>
+                    </div>
+                `;
+            });
+
+            html += `
+                    </div>
                 </div>
             `;
         });
+
+        if (!hasExamples) {
+            examplesList.innerHTML = '<p class="no-data">暂无例句</p>';
+            return;
+        }
 
         examplesList.innerHTML = html;
     }
