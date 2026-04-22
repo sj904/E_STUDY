@@ -22,10 +22,6 @@ class EnglishStudyTool {
             });
         });
 
-        document.getElementById('showMeaningBtn').addEventListener('click', () => {
-            this.showMeaning();
-        });
-
         document.getElementById('nextWordBtn').addEventListener('click', () => {
             this.loadNextWord();
         });
@@ -58,7 +54,7 @@ class EnglishStudyTool {
 
         if (mode === 'normal') {
             removeButton.style.display = 'none';
-            markButtons.style.display = 'none';
+            markButtons.style.display = 'block';
         } else {
             removeButton.style.display = 'block';
             markButtons.style.display = 'none';
@@ -102,10 +98,6 @@ class EnglishStudyTool {
     async loadNextWord() {
         const wordCard = document.getElementById('wordCard');
         const emptyState = document.getElementById('emptyState');
-        const meaningArea = document.getElementById('meaningArea');
-        const showMeaningBtn = document.getElementById('showMeaningBtn');
-        const nextWordBtn = document.getElementById('nextWordBtn');
-        const markButtons = document.getElementById('markButtons');
 
         try {
             let endpoint = '/api/words/random';
@@ -135,10 +127,7 @@ class EnglishStudyTool {
             document.getElementById('currentWord').textContent = this.currentWord.word;
             document.getElementById('pronunciation').textContent = this.currentWord.pronunciation || '';
 
-            meaningArea.innerHTML = '<p class="hint">点击下方按钮查看释义</p>';
-            showMeaningBtn.style.display = 'inline-flex';
-            nextWordBtn.style.display = 'none';
-            markButtons.style.display = 'none';
+            this.renderMeanings();
 
         } catch (error) {
             console.error('加载单词失败:', error);
@@ -146,21 +135,80 @@ class EnglishStudyTool {
         }
     }
 
-    showMeaning() {
-        if (!this.currentWord) return;
-
-        const meaningArea = document.getElementById('meaningArea');
-        const showMeaningBtn = document.getElementById('showMeaningBtn');
-        const nextWordBtn = document.getElementById('nextWordBtn');
-        const markButtons = document.getElementById('markButtons');
-
-        meaningArea.innerHTML = `<p class="meaning">${this.currentWord.meaning}</p>`;
-        showMeaningBtn.style.display = 'none';
-        nextWordBtn.style.display = 'inline-flex';
-
-        if (this.currentMode === 'normal') {
-            markButtons.style.display = 'block';
+    renderMeanings() {
+        const meaningsList = document.getElementById('meaningsList');
+        
+        if (!this.currentWord || !this.currentWord.meanings) {
+            meaningsList.innerHTML = '<p class="no-meaning">暂无释义</p>';
+            return;
         }
+
+        if (this.currentWord.meaning && !this.currentWord.meanings) {
+            meaningsList.innerHTML = `
+                <div class="meaning-item">
+                    <span class="pos-tag pos-unknown">词义</span>
+                    <div class="definition-list">
+                        <p class="definition">${this.currentWord.meaning}</p>
+                    </div>
+                </div>
+            `;
+            return;
+        }
+
+        const posLabels = {
+            'v.': '动词',
+            'n.': '名词',
+            'adj.': '形容词',
+            'adv.': '副词',
+            'prep.': '介词',
+            'conj.': '连词',
+            'pron.': '代词',
+            'num.': '数词',
+            'art.': '冠词',
+            'int.': '感叹词',
+            'aux.': '助动词',
+            'modal v.': '情态动词'
+        };
+
+        let html = '';
+        this.currentWord.meanings.forEach((meaning, index) => {
+            const posLabel = posLabels[meaning.pos] || meaning.pos;
+            const posClass = this.getPosClass(meaning.pos);
+            
+            html += `
+                <div class="meaning-item ${index > 0 ? 'with-border' : ''}">
+                    <span class="pos-tag ${posClass}">${meaning.pos} ${posLabel}</span>
+                    <div class="definition-list">
+                        ${meaning.definitions.map((def, i) => `
+                            <p class="definition">
+                                <span class="definition-number">${i + 1}.</span>
+                                ${def}
+                            </p>
+                        `).join('')}
+                    </div>
+                </div>
+            `;
+        });
+
+        meaningsList.innerHTML = html;
+    }
+
+    getPosClass(pos) {
+        const posMap = {
+            'v.': 'pos-verb',
+            'n.': 'pos-noun',
+            'adj.': 'pos-adj',
+            'adv.': 'pos-adv',
+            'prep.': 'pos-prep',
+            'conj.': 'pos-conj',
+            'pron.': 'pos-pron',
+            'num.': 'pos-num',
+            'art.': 'pos-art',
+            'int.': 'pos-int',
+            'aux.': 'pos-aux',
+            'modal v.': 'pos-modal'
+        };
+        return posMap[pos] || 'pos-unknown';
     }
 
     async markAsEasyWrong() {

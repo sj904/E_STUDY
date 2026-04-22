@@ -158,6 +158,121 @@ header .subtitle {
     line-height: 1.6;
 }
 
+.meanings-list {
+    width: 100%;
+    text-align: left;
+}
+
+.meaning-item {
+    margin-bottom: 15px;
+}
+
+.meaning-item:last-child {
+    margin-bottom: 0;
+}
+
+.meaning-item.with-border {
+    padding-top: 15px;
+    border-top: 1px dashed #dee2e6;
+}
+
+.pos-tag {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.pos-verb {
+    background: #e3f2fd;
+    color: #1565c0;
+}
+
+.pos-noun {
+    background: #f3e5f5;
+    color: #7b1fa2;
+}
+
+.pos-adj {
+    background: #e8f5e9;
+    color: #388e3c;
+}
+
+.pos-adv {
+    background: #fff3e0;
+    color: #e65100;
+}
+
+.pos-prep {
+    background: #fce4ec;
+    color: #c2185b;
+}
+
+.pos-conj {
+    background: #e0f7fa;
+    color: #00838f;
+}
+
+.pos-pron {
+    background: #f1f8e9;
+    color: #558b2f;
+}
+
+.pos-num {
+    background: #fff8e1;
+    color: #ff8f00;
+}
+
+.pos-art {
+    background: #f5f5f5;
+    color: #616161;
+}
+
+.pos-int {
+    background: #ffeb3b;
+    color: #f57f17;
+}
+
+.pos-aux {
+    background: #b3e5fc;
+    color: #01579b;
+}
+
+.pos-modal {
+    background: #ccff90;
+    color: #33691e;
+}
+
+.pos-unknown {
+    background: #f5f5f5;
+    color: #424242;
+}
+
+.definition-list {
+    padding-left: 10px;
+}
+
+.definition {
+    font-size: 1rem;
+    color: #333;
+    line-height: 1.8;
+    margin: 5px 0;
+}
+
+.definition-number {
+    color: #666;
+    margin-right: 5px;
+    font-weight: 500;
+}
+
+.no-meaning {
+    color: #999;
+    font-size: 1rem;
+    text-align: center;
+}
+
 .action-buttons {
     display: flex;
     gap: 15px;

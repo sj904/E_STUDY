@@ -23,16 +23,199 @@ function initDataDir() {
     
     if (!fs.existsSync(WORDS_FILE)) {
         const defaultWords = [
-            { id: 1, word: 'abandon', meaning: '放弃，抛弃', pronunciation: '/əˈbændən/' },
-            { id: 2, word: 'ability', meaning: '能力，才能', pronunciation: '/əˈbɪləti/' },
-            { id: 3, word: 'absorb', meaning: '吸收，理解', pronunciation: '/əbˈsɔːrb/' },
-            { id: 4, word: 'accomplish', meaning: '完成，实现', pronunciation: '/əˈkɑːmplɪʃ/' },
-            { id: 5, word: 'accurate', meaning: '准确的，精确的', pronunciation: '/ˈækjərət/' },
-            { id: 6, word: 'achieve', meaning: '达到，实现', pronunciation: '/əˈtʃiːv/' },
-            { id: 7, word: 'adequate', meaning: '充足的，适当的', pronunciation: '/ˈædɪkwət/' },
-            { id: 8, word: 'adjust', meaning: '调整，适应', pronunciation: '/əˈdʒʌst/' },
-            { id: 9, word: 'advance', meaning: '前进，进步', pronunciation: '/ədˈvæns/' },
-            { id: 10, word: 'advantage', meaning: '优势，有利条件', pronunciation: '/ədˈvæntɪdʒ/' }
+            {
+                id: 1,
+                word: 'abandon',
+                pronunciation: '/əˈbændən/',
+                meanings: [
+                    {
+                        pos: 'v.',
+                        definitions: [
+                            '放弃，抛弃',
+                            '遗弃，离弃',
+                            '放纵，沉湎于',
+                            '放弃（信念、信仰）'
+                        ]
+                    },
+                    {
+                        pos: 'n.',
+                        definitions: [
+                            '放任，狂热',
+                            '尽情，无拘无束'
+                        ]
+                    }
+                ]
+            },
+            {
+                id: 2,
+                word: 'ability',
+                pronunciation: '/əˈbɪləti/',
+                meanings: [
+                    {
+                        pos: 'n.',
+                        definitions: [
+                            '能力，才能',
+                            '本领，才智',
+                            '技能，才干',
+                            '（法律上的）资格，权限'
+                        ]
+                    }
+                ]
+            },
+            {
+                id: 3,
+                word: 'absorb',
+                pronunciation: '/əbˈsɔːrb/',
+                meanings: [
+                    {
+                        pos: 'v.',
+                        definitions: [
+                            '吸收（液体、气体等）',
+                            '理解，掌握（知识）',
+                            '吸引（注意），使全神贯注',
+                            '吞并，兼并',
+                            '承受（冲击、成本等）'
+                        ]
+                    }
+                ]
+            },
+            {
+                id: 4,
+                word: 'accomplish',
+                pronunciation: '/əˈkɑːmplɪʃ/',
+                meanings: [
+                    {
+                        pos: 'v.',
+                        definitions: [
+                            '完成，实现',
+                            '达到，做到',
+                            '走完（路程）',
+                            '使完美，使有造诣'
+                        ]
+                    }
+                ]
+            },
+            {
+                id: 5,
+                word: 'accurate',
+                pronunciation: '/ˈækjərət/',
+                meanings: [
+                    {
+                        pos: 'adj.',
+                        definitions: [
+                            '准确的，精确的',
+                            '正确的，无误的',
+                            '精密的，精准的'
+                        ]
+                    }
+                ]
+            },
+            {
+                id: 6,
+                word: 'achieve',
+                pronunciation: '/əˈtʃiːv/',
+                meanings: [
+                    {
+                        pos: 'v.',
+                        definitions: [
+                            '达到，实现',
+                            '完成，成功',
+                            '获得，赢得',
+                            '通过努力达到'
+                        ]
+                    }
+                ]
+            },
+            {
+                id: 7,
+                word: 'adequate',
+                pronunciation: '/ˈædɪkwət/',
+                meanings: [
+                    {
+                        pos: 'adj.',
+                        definitions: [
+                            '充足的，足够的',
+                            '适当的，胜任的',
+                            '勉强够的，差强人意的'
+                        ]
+                    }
+                ]
+            },
+            {
+                id: 8,
+                word: 'adjust',
+                pronunciation: '/əˈdʒʌst/',
+                meanings: [
+                    {
+                        pos: 'v.',
+                        definitions: [
+                            '调整，调节',
+                            '适应，习惯',
+                            '校正，校准',
+                            '整理，安排',
+                            '解决（纠纷）'
+                        ]
+                    }
+                ]
+            },
+            {
+                id: 9,
+                word: 'advance',
+                pronunciation: '/ədˈvæns/',
+                meanings: [
+                    {
+                        pos: 'v.',
+                        definitions: [
+                            '前进，推进',
+                            '进步，进展',
+                            '提前，提早',
+                            '预付，垫付',
+                            '提出（建议等）'
+                        ]
+                    },
+                    {
+                        pos: 'n.',
+                        definitions: [
+                            '前进，进展',
+                            '进步，改进',
+                            '预付款项',
+                            '（价格）上涨',
+                            '友好表示'
+                        ]
+                    },
+                    {
+                        pos: 'adj.',
+                        definitions: [
+                            '预先的，提前的',
+                            '先行的，先遣的'
+                        ]
+                    }
+                ]
+            },
+            {
+                id: 10,
+                word: 'advantage',
+                pronunciation: '/ədˈvæntɪdʒ/',
+                meanings: [
+                    {
+                        pos: 'n.',
+                        definitions: [
+                            '优势，有利条件',
+                            '好处，利益',
+                            '优点，长处',
+                            '（网球中的）局末平分后领先的一分'
+                        ]
+                    },
+                    {
+                        pos: 'v.',
+                        definitions: [
+                            '有利于，有助于',
+                            '使处于有利地位',
+                            '利用'
+                        ]
+                    }
+                ]
+            }
         ];
         fs.writeFileSync(WORDS_FILE, JSON.stringify(defaultWords, null, 2));
     }
