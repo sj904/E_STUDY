@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "word": "abandon",
+    "meaning": "放弃，抛弃",
+    "pronunciation": "/əˈbændən/"
+  },
+  {
+    "id": 2,
+    "word": "ability",
+    "meaning": "能力，才能",
+    "pronunciation": "/əˈbɪləti/"
+  },
+  {
+    "id": 3,
+    "word": "absorb",
+    "meaning": "吸收，理解",
+    "pronunciation": "/əbˈsɔːrb/"
+  },
+  {
+    "id": 4,
+    "word": "accomplish",
+    "meaning": "完成，实现",
+    "pronunciation": "/əˈkɑːmplɪʃ/"
+  },
+  {
+    "id": 5,
+    "word": "accurate",
+    "meaning": "准确的，精确的",
+    "pronunciation": "/ˈækjərət/"
+  },
+  {
+    "id": 6,
+    "word": "achieve",
+    "meaning": "达到，实现",
+    "pronunciation": "/əˈtʃiːv/"
+  },
+  {
+    "id": 7,
+    "word": "adequate",
+    "meaning": "充足的，适当的",
+    "pronunciation": "/ˈædɪkwət/"
+  },
+  {
+    "id": 8,
+    "word": "adjust",
+    "meaning": "调整，适应",
+    "pronunciation": "/əˈdʒʌst/"
+  },
+  {
+    "id": 9,
+    "word": "advance",
+    "meaning": "前进，进步",
+    "pronunciation": "/ədˈvæns/"
+  },
+  {
+    "id": 10,
+    "word": "advantage",
+    "meaning": "优势，有利条件",
+    "pronunciation": "/ədˈvæntɪdʒ/"
+  }
+]
