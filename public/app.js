@@ -37,6 +37,12 @@ class EnglishStudyTool {
         document.getElementById('removeFromListBtn').addEventListener('click', () => {
             this.removeFromList();
         });
+
+        document.querySelectorAll('.tab-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                this.switchTab(btn.dataset.tab);
+            });
+        });
     }
 
     switchMode(mode) {
@@ -61,6 +67,31 @@ class EnglishStudyTool {
         }
 
         this.loadNextWord();
+    }
+
+    switchTab(tab) {
+        document.querySelectorAll('.tab-btn').forEach(btn => {
+            btn.classList.remove('active');
+            if (btn.dataset.tab === tab) {
+                btn.classList.add('active');
+            }
+        });
+
+        document.querySelectorAll('.tab-pane').forEach(pane => {
+            pane.classList.remove('active');
+        });
+
+        const tabMap = {
+            'examples': 'examplesTab',
+            'synonyms': 'synonymsTab',
+            'nearSynonyms': 'nearSynonymsTab',
+            'phrases': 'phrasesTab'
+        };
+
+        const targetTab = document.getElementById(tabMap[tab]);
+        if (targetTab) {
+            targetTab.classList.add('active');
+        }
     }
 
     async loadStats() {
@@ -128,6 +159,9 @@ class EnglishStudyTool {
             document.getElementById('pronunciation').textContent = this.currentWord.pronunciation || '';
 
             this.renderMeanings();
+            this.renderDetails();
+
+            this.switchTab('examples');
 
         } catch (error) {
             console.error('加载单词失败:', error);
@@ -139,19 +173,18 @@ class EnglishStudyTool {
         const meaningsList = document.getElementById('meaningsList');
         
         if (!this.currentWord || !this.currentWord.meanings) {
-            meaningsList.innerHTML = '<p class="no-meaning">暂无释义</p>';
-            return;
-        }
-
-        if (this.currentWord.meaning && !this.currentWord.meanings) {
-            meaningsList.innerHTML = `
-                <div class="meaning-item">
-                    <span class="pos-tag pos-unknown">词义</span>
-                    <div class="definition-list">
-                        <p class="definition">${this.currentWord.meaning}</p>
+            if (this.currentWord && this.currentWord.meaning) {
+                meaningsList.innerHTML = `
+                    <div class="meaning-item">
+                        <span class="pos-tag pos-unknown">词义</span>
+                        <div class="definition-list">
+                            <p class="definition">${this.currentWord.meaning}</p>
+                        </div>
                     </div>
-                </div>
-            `;
+                `;
+                return;
+            }
+            meaningsList.innerHTML = '<p class="no-meaning">暂无释义</p>';
             return;
         }
 
@@ -191,6 +224,137 @@ class EnglishStudyTool {
         });
 
         meaningsList.innerHTML = html;
+    }
+
+    renderDetails() {
+        const detailsSection = document.getElementById('detailsSection');
+        
+        if (!this.currentWord) {
+            detailsSection.style.display = 'none';
+            return;
+        }
+
+        const hasExamples = this.currentWord.meanings && this.currentWord.meanings.some(m => m.examples && m.examples.length > 0);
+        const hasSynonyms = this.currentWord.synonyms && this.currentWord.synonyms.length > 0;
+        const hasNearSynonyms = this.currentWord.nearSynonyms && this.currentWord.nearSynonyms.length > 0;
+        const hasPhrases = this.currentWord.phrases && this.currentWord.phrases.length > 0;
+
+        if (!hasExamples && !hasSynonyms && !hasNearSynonyms && !hasPhrases) {
+            detailsSection.style.display = 'none';
+            return;
+        }
+
+        detailsSection.style.display = 'block';
+
+        this.renderExamples();
+        this.renderSynonyms();
+        this.renderNearSynonyms();
+        this.renderPhrases();
+    }
+
+    renderExamples() {
+        const examplesList = document.getElementById('examplesList');
+        
+        if (!this.currentWord.meanings) {
+            examplesList.innerHTML = '<p class="no-data">暂无例句</p>';
+            return;
+        }
+
+        let allExamples = [];
+        this.currentWord.meanings.forEach((meaning, index) => {
+            if (meaning.examples && meaning.examples.length > 0) {
+                meaning.examples.forEach(example => {
+                    allExamples.push({
+                        pos: meaning.pos,
+                        example: example
+                    });
+                });
+            }
+        });
+
+        if (allExamples.length === 0) {
+            examplesList.innerHTML = '<p class="no-data">暂无例句</p>';
+            return;
+        }
+
+        let html = '';
+        allExamples.forEach((item, index) => {
+            const posClass = this.getPosClass(item.pos);
+            html += `
+                <div class="example-item">
+                    <span class="example-pos-tag ${posClass}">${item.pos}</span>
+                    <p class="example-text">${item.example}</p>
+                </div>
+            `;
+        });
+
+        examplesList.innerHTML = html;
+    }
+
+    renderSynonyms() {
+        const synonymsList = document.getElementById('synonymsList');
+        
+        if (!this.currentWord.synonyms || this.currentWord.synonyms.length === 0) {
+            synonymsList.innerHTML = '<p class="no-data">暂无同义词</p>';
+            return;
+        }
+
+        let html = '<div class="word-tags">';
+        this.currentWord.synonyms.forEach(item => {
+            html += `
+                <div class="word-tag">
+                    <span class="word-text">${item.word}</span>
+                    <span class="word-meaning">${item.meaning}</span>
+                </div>
+            `;
+        });
+        html += '</div>';
+
+        synonymsList.innerHTML = html;
+    }
+
+    renderNearSynonyms() {
+        const nearSynonymsList = document.getElementById('nearSynonymsList');
+        
+        if (!this.currentWord.nearSynonyms || this.currentWord.nearSynonyms.length === 0) {
+            nearSynonymsList.innerHTML = '<p class="no-data">暂无近义词</p>';
+            return;
+        }
+
+        let html = '<div class="word-tags">';
+        this.currentWord.nearSynonyms.forEach(item => {
+            html += `
+                <div class="word-tag">
+                    <span class="word-text">${item.word}</span>
+                    <span class="word-meaning">${item.meaning}</span>
+                </div>
+            `;
+        });
+        html += '</div>';
+
+        nearSynonymsList.innerHTML = html;
+    }
+
+    renderPhrases() {
+        const phrasesList = document.getElementById('phrasesList');
+        
+        if (!this.currentWord.phrases || this.currentWord.phrases.length === 0) {
+            phrasesList.innerHTML = '<p class="no-data">暂无短语</p>';
+            return;
+        }
+
+        let html = '';
+        this.currentWord.phrases.forEach((item, index) => {
+            html += `
+                <div class="phrase-item">
+                    <span class="phrase-number">${index + 1}.</span>
+                    <span class="phrase-text">${item.phrase}</span>
+                    <span class="phrase-meaning">${item.meaning}</span>
+                </div>
+            `;
+        });
+
+        phrasesList.innerHTML = html;
     }
 
     getPosClass(pos) {

@@ -38,6 +38,38 @@
                     <div class="meanings-list" id="meaningsList"></div>
                 </div>
 
+                <div class="details-section" id="detailsSection" style="display: none;">
+                    <div class="tabs">
+                        <button class="tab-btn active" data-tab="examples">
+                            <span class="tab-icon">📝</span> 例句
+                        </button>
+                        <button class="tab-btn" data-tab="synonyms">
+                            <span class="tab-icon">🔄</span> 同义词
+                        </button>
+                        <button class="tab-btn" data-tab="nearSynonyms">
+                            <span class="tab-icon">🔀</span> 近义词
+                        </button>
+                        <button class="tab-btn" data-tab="phrases">
+                            <span class="tab-icon">📐</span> 短语
+                        </button>
+                    </div>
+                    
+                    <div class="tab-content">
+                        <div class="tab-pane active" id="examplesTab">
+                            <div class="examples-list" id="examplesList"></div>
+                        </div>
+                        <div class="tab-pane" id="synonymsTab">
+                            <div class="words-list" id="synonymsList"></div>
+                        </div>
+                        <div class="tab-pane" id="nearSynonymsTab">
+                            <div class="words-list" id="nearSynonymsList"></div>
+                        </div>
+                        <div class="tab-pane" id="phrasesTab">
+                            <div class="phrases-list" id="phrasesList"></div>
+                        </div>
+                    </div>
+                </div>
+
                 <div class="action-buttons">
                     <button id="nextWordBtn" class="btn secondary">
                         <span class="icon">➡️</span> 下一个单词
