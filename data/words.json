@@ -1,0 +1,401 @@
+[
+  {
+    "id": 1,
+    "word": "abandon",
+    "pronunciation": "/əˈbændən/",
+    "meanings": [
+      {
+        "pos": "v.",
+        "definitions": [
+          "放弃，抛弃",
+          "遗弃，离弃",
+          "放纵，沉湎于",
+          "放弃（信念、信仰）"
+        ],
+        "examples": [
+          "He abandoned his car in the snowstorm. 他在暴风雪中遗弃了他的汽车。",
+          "She abandoned herself to grief after hearing the bad news. 听到坏消息后，她沉浸在悲痛之中。"
+        ]
+      },
+      {
+        "pos": "n.",
+        "definitions": [
+          "放任，狂热",
+          "尽情，无拘无束"
+        ],
+        "examples": [
+          "They danced with wild abandon at the party. 他们在派对上尽情地跳舞。",
+          "The children played with complete abandon in the park. 孩子们在公园里无拘无束地玩耍。"
+        ]
+      }
+    ],
+    "synonyms": [
+      { "word": "desert", "meaning": "遗弃，抛弃" },
+      { "word": "forsake", "meaning": "放弃，背弃" },
+      { "word": "quit", "meaning": "离开，放弃" }
+    ],
+    "nearSynonyms": [
+      { "word": "leave", "meaning": "离开" },
+      { "word": "discard", "meaning": "丢弃" },
+      { "word": "relinquish", "meaning": "放弃" }
+    ],
+    "phrases": [
+      { "phrase": "abandon oneself to", "meaning": "沉湎于，纵情于" },
+      { "phrase": "with abandon", "meaning": "尽情地，无拘无束地" },
+      { "phrase": "abandon ship", "meaning": "弃船（比喻放弃事业）" }
+    ]
+  },
+  {
+    "id": 2,
+    "word": "ability",
+    "pronunciation": "/əˈbɪləti/",
+    "meanings": [
+      {
+        "pos": "n.",
+        "definitions": [
+          "能力，才能",
+          "本领，才智",
+          "技能，才干",
+          "（法律上的）资格，权限"
+        ],
+        "examples": [
+          "She has the ability to solve complex problems. 她有解决复杂问题的能力。",
+          "His ability in mathematics is outstanding. 他在数学方面的能力非常出色。"
+        ]
+      }
+    ],
+    "synonyms": [
+      { "word": "capacity", "meaning": "能力，容量" },
+      { "word": "capability", "meaning": "能力，才能" },
+      { "word": "talent", "meaning": "天赋，才能" }
+    ],
+    "nearSynonyms": [
+      { "word": "skill", "meaning": "技能" },
+      { "word": "competence", "meaning": "能力" },
+      { "word": "aptitude", "meaning": "天资" }
+    ],
+    "phrases": [
+      { "phrase": "ability to do sth", "meaning": "做某事的能力" },
+      { "phrase": "to the best of one's ability", "meaning": "尽某人最大努力" },
+      { "phrase": "reading/writing ability", "meaning": "阅读/写作能力" }
+    ]
+  },
+  {
+    "id": 3,
+    "word": "absorb",
+    "pronunciation": "/əbˈsɔːrb/",
+    "meanings": [
+      {
+        "pos": "v.",
+        "definitions": [
+          "吸收（液体、气体等）",
+          "理解，掌握（知识）",
+          "吸引（注意），使全神贯注",
+          "吞并，兼并",
+          "承受（冲击、成本等）"
+        ],
+        "examples": [
+          "Plants absorb water from the soil. 植物从土壤中吸收水分。",
+          "She was absorbed in her book and didn't hear me. 她全神贯注地看书，没听见我的话。"
+        ]
+      }
+    ],
+    "synonyms": [
+      { "word": "soak", "meaning": "浸泡，吸收" },
+      { "word": "engross", "meaning": "使全神贯注" },
+      { "word": "assimilate", "meaning": "吸收，同化" }
+    ],
+    "nearSynonyms": [
+      { "word": "take in", "meaning": "吸收，理解" },
+      { "word": "incorporate", "meaning": "合并，吸收" },
+      { "word": "digest", "meaning": "消化，吸收" }
+    ],
+    "phrases": [
+      { "phrase": "be absorbed in", "meaning": "全神贯注于" },
+      { "phrase": "absorb knowledge", "meaning": "吸收知识" },
+      { "phrase": "absorb the cost", "meaning": "承担成本" }
+    ]
+  },
+  {
+    "id": 4,
+    "word": "accomplish",
+    "pronunciation": "/əˈkɑːmplɪʃ/",
+    "meanings": [
+      {
+        "pos": "v.",
+        "definitions": [
+          "完成，实现",
+          "达到，做到",
+          "走完（路程）",
+          "使完美，使有造诣"
+        ],
+        "examples": [
+          "We accomplished our goal ahead of schedule. 我们提前完成了目标。",
+          "She accomplished the task with great efficiency. 她高效地完成了这项任务。"
+        ]
+      }
+    ],
+    "synonyms": [
+      { "word": "achieve", "meaning": "达到，实现" },
+      { "word": "fulfill", "meaning": "完成，履行" },
+      { "word": "execute", "meaning": "执行，完成" }
+    ],
+    "nearSynonyms": [
+      { "word": "complete", "meaning": "完成" },
+      { "word": "attain", "meaning": "达到" },
+      { "word": "realize", "meaning": "实现" }
+    ],
+    "phrases": [
+      { "phrase": "accomplish a task", "meaning": "完成任务" },
+      { "phrase": "accomplish a goal", "meaning": "实现目标" },
+      { "phrase": "accomplish nothing", "meaning": "一事无成" }
+    ]
+  },
+  {
+    "id": 5,
+    "word": "accurate",
+    "pronunciation": "/ˈækjərət/",
+    "meanings": [
+      {
+        "pos": "adj.",
+        "definitions": [
+          "准确的，精确的",
+          "正确的，无误的",
+          "精密的，精准的"
+        ],
+        "examples": [
+          "The clock is accurate to within a second. 这个时钟的误差在一秒以内。",
+          "She gave an accurate description of the accident. 她对事故作了准确的描述。"
+        ]
+      }
+    ],
+    "synonyms": [
+      { "word": "precise", "meaning": "精确的，准确的" },
+      { "word": "exact", "meaning": "确切的，精确的" },
+      { "word": "correct", "meaning": "正确的" }
+    ],
+    "nearSynonyms": [
+      { "word": "true", "meaning": "真实的" },
+      { "word": "reliable", "meaning": "可靠的" },
+      { "word": "valid", "meaning": "有效的" }
+    ],
+    "phrases": [
+      { "phrase": "accurate information", "meaning": "准确的信息" },
+      { "phrase": "be accurate in", "meaning": "在...方面准确" },
+      { "phrase": "to be accurate", "meaning": "准确地说" }
+    ]
+  },
+  {
+    "id": 6,
+    "word": "achieve",
+    "pronunciation": "/əˈtʃiːv/",
+    "meanings": [
+      {
+        "pos": "v.",
+        "definitions": [
+          "达到，实现",
+          "完成，成功",
+          "获得，赢得",
+          "通过努力达到"
+        ],
+        "examples": [
+          "He achieved his dream of becoming a doctor. 他实现了当医生的梦想。",
+          "The company achieved record profits this year. 公司今年创下了创纪录的利润。"
+        ]
+      }
+    ],
+    "synonyms": [
+      { "word": "attain", "meaning": "达到，获得" },
+      { "word": "accomplish", "meaning": "完成，实现" },
+      { "word": "reach", "meaning": "到达，达成" }
+    ],
+    "nearSynonyms": [
+      { "word": "obtain", "meaning": "获得" },
+      { "word": "secure", "meaning": "获得，确保" },
+      { "word": "win", "meaning": "赢得" }
+    ],
+    "phrases": [
+      { "phrase": "achieve success", "meaning": "获得成功" },
+      { "phrase": "achieve a goal", "meaning": "达到目标" },
+      { "phrase": "achieve one's ambition", "meaning": "实现抱负" }
+    ]
+  },
+  {
+    "id": 7,
+    "word": "adequate",
+    "pronunciation": "/ˈædɪkwət/",
+    "meanings": [
+      {
+        "pos": "adj.",
+        "definitions": [
+          "充足的，足够的",
+          "适当的，胜任的",
+          "勉强够的，差强人意的"
+        ],
+        "examples": [
+          "We have adequate time to finish the project. 我们有足够的时间完成这个项目。",
+          "Her performance was adequate but not outstanding. 她的表现尚可，但并不出色。"
+        ]
+      }
+    ],
+    "synonyms": [
+      { "word": "sufficient", "meaning": "足够的，充分的" },
+      { "word": "enough", "meaning": "足够的" },
+      { "word": "competent", "meaning": "胜任的" }
+    ],
+    "nearSynonyms": [
+      { "word": "satisfactory", "meaning": "令人满意的" },
+      { "word": "acceptable", "meaning": "可接受的" },
+      { "word": "suitable", "meaning": "合适的" }
+    ],
+    "phrases": [
+      { "phrase": "adequate resources", "meaning": "充足的资源" },
+      { "phrase": "be adequate for", "meaning": "对...足够" },
+      { "phrase": "adequate to the task", "meaning": "胜任这项任务" }
+    ]
+  },
+  {
+    "id": 8,
+    "word": "adjust",
+    "pronunciation": "/əˈdʒʌst/",
+    "meanings": [
+      {
+        "pos": "v.",
+        "definitions": [
+          "调整，调节",
+          "适应，习惯",
+          "校正，校准",
+          "整理，安排",
+          "解决（纠纷）"
+        ],
+        "examples": [
+          "You need to adjust the camera settings. 你需要调整相机的设置。",
+          "It took her a while to adjust to the new job. 她花了一段时间才适应新工作。"
+        ]
+      }
+    ],
+    "synonyms": [
+      { "word": "adapt", "meaning": "适应，改编" },
+      { "word": "regulate", "meaning": "调节，控制" },
+      { "word": "tune", "meaning": "调整，调音" }
+    ],
+    "nearSynonyms": [
+      { "word": "modify", "meaning": "修改" },
+      { "word": "alter", "meaning": "改变" },
+      { "word": "accommodate", "meaning": "适应" }
+    ],
+    "phrases": [
+      { "phrase": "adjust to", "meaning": "适应" },
+      { "phrase": "adjust oneself to", "meaning": "使自己适应" },
+      { "phrase": "make adjustments", "meaning": "做出调整" }
+    ]
+  },
+  {
+    "id": 9,
+    "word": "advance",
+    "pronunciation": "/ədˈvæns/",
+    "meanings": [
+      {
+        "pos": "v.",
+        "definitions": [
+          "前进，推进",
+          "进步，进展",
+          "提前，提早",
+          "预付，垫付",
+          "提出（建议等）"
+        ],
+        "examples": [
+          "The troops advanced toward the enemy. 部队向敌人前进。",
+          "He advanced a new theory at the conference. 他在会议上提出了一个新理论。"
+        ]
+      },
+      {
+        "pos": "n.",
+        "definitions": [
+          "前进，进展",
+          "进步，改进",
+          "预付款项",
+          "（价格）上涨",
+          "友好表示"
+        ],
+        "examples": [
+          "There have been great advances in technology. 技术方面取得了巨大进步。",
+          "He asked for an advance on his salary. 他要求预支薪水。"
+        ]
+      },
+      {
+        "pos": "adj.",
+        "definitions": [
+          "预先的，提前的",
+          "先行的，先遣的"
+        ],
+        "examples": [
+          "We need advance notice of your arrival. 我们需要提前收到你到达的通知。",
+          "The advance team arrived first. 先遣队最先到达。"
+        ]
+      }
+    ],
+    "synonyms": [
+      { "word": "progress", "meaning": "进步，进展" },
+      { "word": "proceed", "meaning": "前进，继续" },
+      { "word": "forward", "meaning": "向前推进" }
+    ],
+    "nearSynonyms": [
+      { "word": "develop", "meaning": "发展" },
+      { "word": "improve", "meaning": "改进" },
+      { "word": "move forward", "meaning": "前进" }
+    ],
+    "phrases": [
+      { "phrase": "in advance", "meaning": "提前，预先" },
+      { "phrase": "advance payment", "meaning": "预付款" },
+      { "phrase": "advance warning", "meaning": "预先警告" }
+    ]
+  },
+  {
+    "id": 10,
+    "word": "advantage",
+    "pronunciation": "/ədˈvæntɪdʒ/",
+    "meanings": [
+      {
+        "pos": "n.",
+        "definitions": [
+          "优势，有利条件",
+          "好处，利益",
+          "优点，长处",
+          "（网球中的）局末平分后领先的一分"
+        ],
+        "examples": [
+          "His experience gave him an advantage over others. 他的经验使他比别人有优势。",
+          "The main advantage of this plan is its simplicity. 这个计划的主要优点是简单。"
+        ]
+      },
+      {
+        "pos": "v.",
+        "definitions": [
+          "有利于，有助于",
+          "使处于有利地位",
+          "利用"
+        ],
+        "examples": [
+          "The new policy advantages small businesses. 新政策对小企业有利。",
+          "We should advantage ourselves of this opportunity. 我们应该利用这个机会。"
+        ]
+      }
+    ],
+    "synonyms": [
+      { "word": "benefit", "meaning": "利益，好处" },
+      { "word": "edge", "meaning": "优势，边缘" },
+      { "word": "upper hand", "meaning": "优势" }
+    ],
+    "nearSynonyms": [
+      { "word": "merit", "meaning": "优点" },
+      { "word": "strength", "meaning": "长处" },
+      { "word": "profit", "meaning": "利益" }
+    ],
+    "phrases": [
+      { "phrase": "take advantage of", "meaning": "利用" },
+      { "phrase": "have an advantage over", "meaning": "比...有优势" },
+      { "phrase": "to one's advantage", "meaning": "对某人有利" }
+    ]
+  }
+]
